@@ -1,0 +1,154 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* ── 섹션 타이틀 ── */
+.sectionTitle {
+  font-family: var(--font-ko);
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--color-text);
+  border-bottom: 2px solid var(--color-key);
+  padding-bottom: 10px;
+  margin-bottom: 2px;
+}
+
+/* ── Fieldset ── */
+.fieldset {
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+  padding: 16px 16px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* Section Badge 스타일 */
+.legend {
+  font-size: 11px;
+  font-weight: 600;
+  background: var(--color-key);
+  color: #ffffff;
+  padding: 3px 10px;
+  border-radius: 4px;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+  font-family: var(--font-en);
+}
+
+/* ── 필드 ── */
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.label {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--color-text-mid);
+  letter-spacing: 0.2px;
+}
+
+.required {
+  color: #e53935;
+  margin-left: 2px;
+}
+
+.input {
+  width: 100%;
+  padding: 9px 12px;
+  font-family: var(--font-ko);
+  font-size: 14px;
+  border: 1.5px solid var(--color-border);
+  border-radius: 6px;
+  background: var(--color-bg-light);
+  color: var(--color-text);
+  transition: border-color 0.15s, box-shadow 0.15s;
+  outline: none;
+}
+
+.input:focus {
+  border-color: var(--color-key);
+  box-shadow: 0 0 0 3px rgba(45, 121, 219, 0.15);
+  background: #fff;
+}
+
+.input::placeholder {
+  color: var(--color-border-light);
+}
+
+.input[type='date'],
+.input[type='time'] {
+  cursor: pointer;
+}
+
+/* ── PDF 저장 버튼 ── */
+.exportBtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  padding: 13px;
+  background: var(--color-key);
+  color: #ffffff;
+  font-family: var(--font-ko);
+  font-size: 15px;
+  font-weight: 700;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: opacity 0.15s, transform 0.1s, box-shadow 0.15s;
+  letter-spacing: 0.3px;
+  margin-top: 4px;
+  box-shadow: 0 4px 14px rgba(45, 121, 219, 0.35);
+}
+
+.exportBtn:hover:not(:disabled) {
+  opacity: 0.88;
+  transform: translateY(-1px);
+  box-shadow: 0 6px 18px rgba(45, 121, 219, 0.45);
+}
+
+.exportBtn:active:not(:disabled) {
+  transform: translateY(0);
+  box-shadow: 0 2px 8px rgba(45, 121, 219, 0.3);
+}
+
+.exportBtn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+.btnIcon {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+}
+
+/* ── 로딩 스피너 ── */
+.spinner {
+  display: inline-block;
+  width: 16px;
+  height: 16px;
+  border: 2px solid rgba(255, 255, 255, 0.35);
+  border-top-color: #ffffff;
+  border-radius: 50%;
+  animation: spin 0.7s linear infinite;
+  flex-shrink: 0;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+/* ── 안내 문구 ── */
+.hint {
+  font-size: 11px;
+  color: var(--color-text-sub);
+  text-align: center;
+}

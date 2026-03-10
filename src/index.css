@@ -1,0 +1,44 @@
+/* ── CSS 변수: EXEM Design System 토큰 ── */
+:root {
+  --color-key: #2D79DB;              /* EXEM Blue — Primary */
+  --color-key-dark: #1a5fb8;         /* Blue 어두운 변형 */
+  --color-key-bg: rgba(45, 121, 219, 0.08);   /* Blue 연한 배경 */
+  --color-key-bg-mid: rgba(45, 121, 219, 0.15); /* Blue 중간 배경 */
+  --color-cyan: #50EDFF;             /* EXEM Cyan — Accent */
+  --color-dark: #131313;             /* Primary Text / Dark bg */
+  --color-dark-2: #383E54;           /* Dark Accent */
+  --color-text: #131313;             /* 본문 텍스트 */
+  --color-text-sub: #606060;         /* 서브 텍스트 (Muted) */
+  --color-text-mid: #373737;         /* 중간 텍스트 (Secondary) */
+  --color-border: #E4E5E4;           /* 기본 테두리 */
+  --color-border-light: #CDD2D5;     /* 연한 테두리 */
+  --color-bg-panel: #F6F6F6;         /* 패널 배경 (Soft Gray) */
+  --color-bg-light: #F8F9F9;         /* Light Gray */
+  --color-card-gray: #525252;        /* Card accent */
+
+  /* 폰트 */
+  --font-ko: 'Pretendard Variable', Pretendard, 'Malgun Gothic', '맑은 고딕', sans-serif;
+  --font-en: 'Unica77LL', 'Unica 77 LL', var(--font-ko);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  height: 100%;
+  font-family: var(--font-ko);
+  background-color: var(--color-bg-panel);
+  color: var(--color-text);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  height: 100%;
+}

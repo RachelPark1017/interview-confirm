@@ -1,0 +1,183 @@
+/* ══ A4 페이지 기본 ══ */
+.page {
+  width: 794px;
+  min-height: 1123px;
+  background: #ffffff;
+  padding: 60px 70px 50px;
+  display: flex;
+  flex-direction: column;
+  font-family: 'Pretendard Variable', Pretendard, 'Malgun Gothic', '맑은 고딕', sans-serif;
+  font-size: 13px;
+  color: var(--color-text);
+  position: relative;
+}
+
+/* ══ 상단 헤더: 로고 ══ */
+.docHeader {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  margin-bottom: 28px;
+  padding-bottom: 14px;
+  border-bottom: 2.5px solid var(--color-key);
+}
+
+.logo {
+  height: 34px;
+  width: auto;
+  object-fit: contain;
+  display: block;
+}
+
+/* ══ 제목 ══ */
+.titleBlock {
+  text-align: center;
+  margin-bottom: 40px;
+  padding: 20px 0 24px;
+}
+
+.docTitle {
+  font-family: 'Pretendard Variable', Pretendard, 'Malgun Gothic', sans-serif;
+  font-size: 26px;
+  font-weight: 800;
+  letter-spacing: 12px;
+  color: var(--color-text);
+  display: inline-block;
+  padding-bottom: 10px;
+  border-bottom: 2px solid var(--color-key);
+}
+
+/* ══ 정보 테이블 ══ */
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 32px;
+  border: 1.5px solid var(--color-dark-2);
+}
+
+.colHeader {
+  width: 28%;
+}
+
+.colValue {
+  width: 72%;
+}
+
+.th,
+.td {
+  padding: 11px 18px;
+  font-size: 13px;
+  vertical-align: middle;
+  border: 1px solid var(--color-border);
+  line-height: 1.6;
+}
+
+.th {
+  background: var(--color-key-bg);
+  font-weight: 700;
+  color: var(--color-text);
+  text-align: center;
+  white-space: nowrap;
+  letter-spacing: 1px;
+}
+
+.thHighlight {
+  background: var(--color-key-bg-mid);
+  color: var(--color-text);
+}
+
+.td {
+  background: #fff;
+  color: var(--color-text-mid);
+  font-weight: 500;
+}
+
+.tdHighlight {
+  font-weight: 700;
+  font-size: 14px;
+  color: var(--color-text);
+}
+
+.placeholder {
+  color: var(--color-border-light);
+  font-weight: 400;
+}
+
+/* ══ 표 하단 확인 문구 ══ */
+.belowTableText {
+  font-size: 14.5px;
+  font-weight: 500;
+  color: var(--color-text-mid);
+  text-align: center;
+  line-height: 1.9;
+  margin-bottom: 20px;
+  letter-spacing: 0.2px;
+}
+
+/* ══ 발행일 ══ */
+.issueDate {
+  text-align: center;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--color-text-sub);
+  letter-spacing: 2px;
+  margin-bottom: 36px;
+}
+
+/* ══ 회사 서명 블록 ══ */
+.signatureBlock {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  margin-top: auto;
+}
+
+.companyNameWrapper {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding-right: 48px;
+}
+
+.companyFullName {
+  font-size: 18px;
+  font-weight: 800;
+  color: var(--color-text);
+  letter-spacing: 9px;
+  font-family: 'Pretendard Variable', Pretendard, 'Malgun Gothic', sans-serif;
+  white-space: nowrap;
+}
+
+.sealImg {
+  position: absolute;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 76px;
+  height: 76px;
+  object-fit: contain;
+}
+
+/* ══ 사업자번호·주소 ══ */
+.footerRegistration,
+.footerAddress {
+  font-size: 12px;
+  color: var(--color-text-sub);
+  text-align: center;
+  letter-spacing: 0.3px;
+  line-height: 1.8;
+}
+
+.footerRegistration {
+  margin-top: 4px;
+}
+
+/* ══ 하단 키컬러 장식선 — Blue → Cyan 그라디언트 ══ */
+.bottomBar {
+  height: 4px;
+  background: linear-gradient(90deg, var(--color-dark-2) 0%, var(--color-key) 60%, var(--color-cyan) 100%);
+  border-radius: 2px;
+  margin-top: 32px;
+}
